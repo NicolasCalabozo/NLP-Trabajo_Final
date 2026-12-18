@@ -5,6 +5,7 @@ Trabajo Práctico Final de **Procesamiento del Lenguaje Natural (TUIA)** — 2.�
 - **Alumno:** Nicolás Calabozo
 - **Docentes:** Juan Pablo Manson, Alan Geary, Nicolás Di Marco
 - **Fecha de entrega:** 18/12/2026
+- **Video explicativo:** [Carpeta en Google Drive](https://drive.google.com/drive/folders/1Rakhe7te87p_bd6Q0tAxAEDC222B47oU?usp=sharing)
 
 El proyecto implementa en Google Colab —**100 % local y sin APIs externas de LLM**— un asistente virtual para la cadena de electrodomésticos **TUIA Hogar** (14 sucursales en Argentina), dividido en dos etapas:
 
@@ -17,15 +18,8 @@ El proyecto implementa en Google Colab —**100 % local y sin APIs externas de L
 
 ```text
 NLP-Trabajo_Final/
-├── TP_Final_NLP_2026_TUIA_Hogar.ipynb       # Cuaderno principal (80 celdas) para Google Colab
-├── INFORME_TP_Final_NLP_2026_TUIA_Hogar.2.md # Informe técnico del trabajo
-├── imagenes_informe/                        # Gráficos extraídos del cuaderno para el informe
-│   ├── fig01_comparativa_clasificadores.png
-│   ├── fig02_agente_prueba4_evolucion_devoluciones_2026.png
-│   ├── fig03_agente_prueba5_top10_vendedores_devoluciones.png
-│   ├── fig04_agente_propia3_distribucion_devoluciones.png
-│   └── fig05_agente_propia4_facturacion_2026_sucursal.png
-├── .gitignore
+├── TP_Final_NLP_2026_TUIA_Hogar.ipynb       # Notebook para Google Colab
+├── Informe Trabajo Final - NLP.pdf          # Informe técnico del trabajo
 └── README.md
 ```
 
